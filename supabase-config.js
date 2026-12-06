@@ -1,0 +1,1 @@
+const SUPABASE_URL="https://gzebkxtuvvtermkjaofp.supabase.co",SUPABASE_KEY="sb_publishable_eeRvkFRCbPNd5ZmTCKXo5w_rcQIMhAj";
